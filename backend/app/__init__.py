@@ -1,0 +1,1 @@
+"""TranslitAI FastAPI backend package."""

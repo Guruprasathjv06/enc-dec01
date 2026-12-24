@@ -1,0 +1,42 @@
+{
+  "architecture": "MultilingualTransliterationTransformer",
+  "version": "1.0.0",
+  "transformer": {
+    "vocab_size": 714,
+    "d_model": 128,
+    "num_heads": 4,
+    "num_encoder_layers": 3,
+    "num_decoder_layers": 3,
+    "d_ff": 512,
+    "dropout": 0.05,
+    "max_seq_len": 64,
+    "pad_idx": 0,
+    "share_embeddings": true
+  },
+  "training": {
+    "d_model": 128,
+    "num_heads": 4,
+    "num_encoder_layers": 3,
+    "num_decoder_layers": 3,
+    "d_ff": 512,
+    "dropout": 0.05,
+    "max_seq_len": 64,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "grad_clip": 1.0,
+    "epochs": 14,
+    "early_stopping_patience": 5,
+    "use_amp": false,
+    "num_workers": 0,
+    "pin_memory": false,
+    "temperature": 0.5,
+    "max_train_per_lang": 2000,
+    "max_val_per_lang": 300,
+    "max_test_per_lang": 300,
+    "device": "cpu",
+    "seed": 42
+  },
+  "parameter_count": 1572554,
+  "trainable_parameter_count": 1572554
+}

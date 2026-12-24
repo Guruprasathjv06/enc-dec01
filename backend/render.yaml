@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: translitai-backend
+    runtime: python
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: uvicorn backend.app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: MODEL_EXPORT_DIR
+        value: models/exports
+      - key: CORS_ORIGINS
+        value: https://your-frontend.vercel.app

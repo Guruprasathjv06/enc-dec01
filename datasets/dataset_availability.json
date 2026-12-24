@@ -1,0 +1,714 @@
+[
+  {
+    "code": "ta",
+    "name": "Tamil",
+    "native_name": "தமிழ்",
+    "script": "Tamil",
+    "aksharantar_key": "tam",
+    "source": "https://huggingface.co/datasets/ai4bharat/Aksharantar",
+    "license": "CC-BY-4.0 / CC (Aksharantar)",
+    "status": "Dataset ready",
+    "available": true,
+    "raw_counts": {
+      "train": 3230902,
+      "validation": 8824,
+      "test": 11499
+    },
+    "columns": [
+      "unique_identifier",
+      "native word",
+      "english word",
+      "source",
+      "score"
+    ],
+    "split_files": {
+      "train": [
+        "datasets/raw/ta/tam_train.json"
+      ],
+      "validation": [
+        "datasets/raw/ta/tam_valid.json"
+      ],
+      "test": [
+        "datasets/raw/ta/tam_test.json"
+      ]
+    }
+  },
+  {
+    "code": "hi",
+    "name": "Hindi",
+    "native_name": "हिन्दी",
+    "script": "Devanagari",
+    "aksharantar_key": "hin",
+    "source": "https://huggingface.co/datasets/ai4bharat/Aksharantar",
+    "license": "CC-BY-4.0 / CC (Aksharantar)",
+    "status": "Dataset ready",
+    "available": true,
+    "raw_counts": {
+      "train": 1299155,
+      "validation": 6357,
+      "test": 10112
+    },
+    "columns": [
+      "unique_identifier",
+      "native word",
+      "english word",
+      "source",
+      "score"
+    ],
+    "split_files": {
+      "train": [
+        "datasets/raw/hi/hin_train.json"
+      ],
+      "validation": [
+        "datasets/raw/hi/hin_valid.json"
+      ],
+      "test": [
+        "datasets/raw/hi/hin_test.json"
+      ]
+    }
+  },
+  {
+    "code": "te",
+    "name": "Telugu",
+    "native_name": "తెలుగు",
+    "script": "Telugu",
+    "aksharantar_key": "tel",
+    "source": "https://huggingface.co/datasets/ai4bharat/Aksharantar",
+    "license": "CC-BY-4.0 / CC (Aksharantar)",
+    "status": "Dataset ready",
+    "available": true,
+    "raw_counts": {
+      "train": 2429562,
+      "validation": 7681,
+      "test": 10260
+    },
+    "columns": [
+      "unique_identifier",
+      "native word",
+      "english word",
+      "source",
+      "score"
+    ],
+    "split_files": {
+      "train": [
+        "datasets/raw/te/tel_train.json"
+      ],
+      "validation": [
+        "datasets/raw/te/tel_valid.json"
+      ],
+      "test": [
+        "datasets/raw/te/tel_test.json"
+      ]
+    }
+  },
+  {
+    "code": "ml",
+    "name": "Malayalam",
+    "native_name": "മലയാളം",
+    "script": "Malayalam",
+    "aksharantar_key": "mal",
+    "source": "https://huggingface.co/datasets/ai4bharat/Aksharantar",
+    "license": "CC-BY-4.0 / CC (Aksharantar)",
+    "status": "Dataset ready",
+    "available": true,
+    "raw_counts": {
+      "train": 4100621,
+      "validation": 7613,
+      "test": 12451
+    },
+    "columns": [
+      "unique_identifier",
+      "native word",
+      "english word",
+      "source",
+      "score"
+    ],
+    "split_files": {
+      "train": [
+        "datasets/raw/ml/mal_train.json"
+      ],
+      "validation": [
+        "datasets/raw/ml/mal_valid.json"
+      ],
+      "test": [
+        "datasets/raw/ml/mal_test.json"
+      ]
+    }
+  },
+  {
+    "code": "kn",
+    "name": "Kannada",
+    "native_name": "ಕನ್ನಡ",
+    "script": "Kannada",
+    "aksharantar_key": "kan",
+    "source": "https://huggingface.co/datasets/ai4bharat/Aksharantar",
+    "license": "CC-BY-4.0 / CC (Aksharantar)",
+    "status": "Dataset ready",
+    "available": true,
+    "raw_counts": {
+      "train": 2906728,
+      "validation": 7025,
+      "test": 11380
+    },
+    "columns": [
+      "unique_identifier",
+      "native word",
+      "english word",
+      "source",
+      "score"
+    ],
+    "split_files": {
+      "train": [
+        "datasets/raw/kn/kan_train.json"
+      ],
+      "validation": [
+        "datasets/raw/kn/kan_valid.json"
+      ],
+      "test": [
+        "datasets/raw/kn/kan_test.json"
+      ]
+    }
+  },
+  {
+    "code": "bn",
+    "name": "Bengali",
+    "native_name": "বাংলা",
+    "script": "Bengali",
+    "aksharantar_key": "ben",
+    "source": "https://huggingface.co/datasets/ai4bharat/Aksharantar",
+    "license": "CC-BY-4.0 / CC (Aksharantar)",
+    "status": "Dataset ready",
+    "available": true,
+    "raw_counts": {
+      "train": 1231428,
+      "validation": 11276,
+      "test": 14167
+    },
+    "columns": [
+      "unique_identifier",
+      "native word",
+      "english word",
+      "source",
+      "score"
+    ],
+    "split_files": {
+      "train": [
+        "datasets/raw/bn/ben_train.json"
+      ],
+      "validation": [
+        "datasets/raw/bn/ben_valid.json"
+      ],
+      "test": [
+        "datasets/raw/bn/ben_test.json"
+      ]
+    }
+  },
+  {
+    "code": "gu",
+    "name": "Gujarati",
+    "native_name": "ગુજરાતી",
+    "script": "Gujarati",
+    "aksharantar_key": "guj",
+    "source": "https://huggingface.co/datasets/ai4bharat/Aksharantar",
+    "license": "CC-BY-4.0 / CC (Aksharantar)",
+    "status": "Dataset ready",
+    "available": true,
+    "raw_counts": {
+      "train": 1143212,
+      "validation": 12419,
+      "test": 18077
+    },
+    "columns": [
+      "unique_identifier",
+      "native word",
+      "english word",
+      "source",
+      "score"
+    ],
+    "split_files": {
+      "train": [
+        "datasets/raw/gu/guj_train.json"
+      ],
+      "validation": [
+        "datasets/raw/gu/guj_valid.json"
+      ],
+      "test": [
+        "datasets/raw/gu/guj_test.json"
+      ]
+    }
+  },
+  {
+    "code": "mr",
+    "name": "Marathi",
+    "native_name": "मराठी",
+    "script": "Devanagari",
+    "aksharantar_key": "mar",
+    "source": "https://huggingface.co/datasets/ai4bharat/Aksharantar",
+    "license": "CC-BY-4.0 / CC (Aksharantar)",
+    "status": "Dataset ready",
+    "available": true,
+    "raw_counts": {
+      "train": 1452748,
+      "validation": 7646,
+      "test": 12190
+    },
+    "columns": [
+      "unique_identifier",
+      "native word",
+      "english word",
+      "source",
+      "score"
+    ],
+    "split_files": {
+      "train": [
+        "datasets/raw/mr/mar_train.json"
+      ],
+      "validation": [
+        "datasets/raw/mr/mar_valid.json"
+      ],
+      "test": [
+        "datasets/raw/mr/mar_test.json"
+      ]
+    }
+  },
+  {
+    "code": "pa",
+    "name": "Punjabi",
+    "native_name": "ਪੰਜਾਬੀ",
+    "script": "Gurmukhi",
+    "aksharantar_key": "pan",
+    "source": "https://huggingface.co/datasets/ai4bharat/Aksharantar",
+    "license": "CC-BY-4.0 / CC (Aksharantar)",
+    "status": "Dataset ready",
+    "available": true,
+    "raw_counts": {
+      "train": 514724,
+      "validation": 8880,
+      "test": 11237
+    },
+    "columns": [
+      "unique_identifier",
+      "native word",
+      "english word",
+      "source",
+      "score"
+    ],
+    "split_files": {
+      "train": [
+        "datasets/raw/pa/pan_train.json"
+      ],
+      "validation": [
+        "datasets/raw/pa/pan_valid.json"
+      ],
+      "test": [
+        "datasets/raw/pa/pan_test.json"
+      ]
+    }
+  },
+  {
+    "code": "or",
+    "name": "Odia",
+    "native_name": "ଓଡ଼ିଆ",
+    "script": "Odia",
+    "aksharantar_key": "ori",
+    "source": "https://huggingface.co/datasets/ai4bharat/Aksharantar",
+    "license": "CC-BY-4.0 / CC (Aksharantar)",
+    "status": "Dataset ready",
+    "available": true,
+    "raw_counts": {
+      "train": 346492,
+      "validation": 3093,
+      "test": 4228
+    },
+    "columns": [
+      "unique_identifier",
+      "native word",
+      "english word",
+      "source",
+      "score"
+    ],
+    "split_files": {
+      "train": [
+        "datasets/raw/or/ori_train.json"
+      ],
+      "validation": [
+        "datasets/raw/or/ori_valid.json"
+      ],
+      "test": [
+        "datasets/raw/or/ori_test.json"
+      ]
+    }
+  },
+  {
+    "code": "as",
+    "name": "Assamese",
+    "native_name": "অসমীয়া",
+    "script": "Bengali-Assamese",
+    "aksharantar_key": "asm",
+    "source": "https://huggingface.co/datasets/ai4bharat/Aksharantar",
+    "license": "CC-BY-4.0 / CC (Aksharantar)",
+    "status": "Dataset ready",
+    "available": true,
+    "raw_counts": {
+      "train": 178630,
+      "validation": 3788,
+      "test": 5506
+    },
+    "columns": [
+      "unique_identifier",
+      "native word",
+      "english word",
+      "source",
+      "score"
+    ],
+    "split_files": {
+      "train": [
+        "datasets/raw/as/asm_train.json"
+      ],
+      "validation": [
+        "datasets/raw/as/asm_valid.json"
+      ],
+      "test": [
+        "datasets/raw/as/asm_test.json"
+      ]
+    }
+  },
+  {
+    "code": "ur",
+    "name": "Urdu",
+    "native_name": "اردو",
+    "script": "Perso-Arabic",
+    "aksharantar_key": "urd",
+    "source": "https://huggingface.co/datasets/ai4bharat/Aksharantar",
+    "license": "CC-BY-4.0 / CC (Aksharantar)",
+    "status": "Dataset ready",
+    "available": true,
+    "raw_counts": {
+      "train": 699024,
+      "validation": 12419,
+      "test": 14878
+    },
+    "columns": [
+      "unique_identifier",
+      "native word",
+      "english word",
+      "source",
+      "score"
+    ],
+    "split_files": {
+      "train": [
+        "datasets/raw/ur/urd_train.json"
+      ],
+      "validation": [
+        "datasets/raw/ur/urd_valid.json"
+      ],
+      "test": [
+        "datasets/raw/ur/urd_test.json"
+      ]
+    }
+  },
+  {
+    "code": "sa",
+    "name": "Sanskrit",
+    "native_name": "संस्कृतम्",
+    "script": "Devanagari",
+    "aksharantar_key": "san",
+    "source": "https://huggingface.co/datasets/ai4bharat/Aksharantar",
+    "license": "CC-BY-4.0 / CC (Aksharantar)",
+    "status": "Dataset ready",
+    "available": true,
+    "raw_counts": {
+      "train": 1813369,
+      "validation": 3398,
+      "test": 5302
+    },
+    "columns": [
+      "unique_identifier",
+      "native word",
+      "english word",
+      "source",
+      "score"
+    ],
+    "split_files": {
+      "train": [
+        "datasets/raw/sa/san_train.json"
+      ],
+      "validation": [
+        "datasets/raw/sa/san_valid.json"
+      ],
+      "test": [
+        "datasets/raw/sa/san_test.json"
+      ]
+    }
+  },
+  {
+    "code": "ne",
+    "name": "Nepali",
+    "native_name": "नेपाली",
+    "script": "Devanagari",
+    "aksharantar_key": "nep",
+    "source": "https://huggingface.co/datasets/ai4bharat/Aksharantar",
+    "license": "CC-BY-4.0 / CC (Aksharantar)",
+    "status": "Dataset ready",
+    "available": true,
+    "raw_counts": {
+      "train": 2397414,
+      "validation": 2804,
+      "test": 4101
+    },
+    "columns": [
+      "unique_identifier",
+      "native word",
+      "english word",
+      "source",
+      "score"
+    ],
+    "split_files": {
+      "train": [
+        "datasets/raw/ne/nep_train.json"
+      ],
+      "validation": [
+        "datasets/raw/ne/nep_valid.json"
+      ],
+      "test": [
+        "datasets/raw/ne/nep_test.json"
+      ]
+    }
+  },
+  {
+    "code": "kok",
+    "name": "Konkani",
+    "native_name": "कोंकणी",
+    "script": "Devanagari",
+    "aksharantar_key": "kok",
+    "source": "https://huggingface.co/datasets/ai4bharat/Aksharantar",
+    "license": "CC-BY-4.0 / CC (Aksharantar)",
+    "status": "Dataset ready",
+    "available": true,
+    "raw_counts": {
+      "train": 612525,
+      "validation": 3502,
+      "test": 5042
+    },
+    "columns": [
+      "unique_identifier",
+      "native word",
+      "english word",
+      "source",
+      "score"
+    ],
+    "split_files": {
+      "train": [
+        "datasets/raw/kok/kok_train.json"
+      ],
+      "validation": [
+        "datasets/raw/kok/kok_valid.json"
+      ],
+      "test": [
+        "datasets/raw/kok/kok_test.json"
+      ]
+    }
+  },
+  {
+    "code": "mai",
+    "name": "Maithili",
+    "native_name": "मैथिली",
+    "script": "Devanagari",
+    "aksharantar_key": "mai",
+    "source": "https://huggingface.co/datasets/ai4bharat/Aksharantar",
+    "license": "CC-BY-4.0 / CC (Aksharantar)",
+    "status": "Dataset ready",
+    "available": true,
+    "raw_counts": {
+      "train": 282639,
+      "validation": 3790,
+      "test": 5449
+    },
+    "columns": [
+      "unique_identifier",
+      "native word",
+      "english word",
+      "source",
+      "score"
+    ],
+    "split_files": {
+      "train": [
+        "datasets/raw/mai/mai_train.json"
+      ],
+      "validation": [
+        "datasets/raw/mai/mai_valid.json"
+      ],
+      "test": [
+        "datasets/raw/mai/mai_test.json"
+      ]
+    }
+  },
+  {
+    "code": "sd",
+    "name": "Sindhi",
+    "native_name": "سنڌي",
+    "script": "Perso-Arabic",
+    "aksharantar_key": "sid",
+    "source": "https://huggingface.co/datasets/ai4bharat/Aksharantar",
+    "license": "CC-BY-4.0 / CC (Aksharantar)",
+    "status": "Dataset ready",
+    "available": true,
+    "raw_counts": {
+      "train": 59715,
+      "validation": 8375,
+      "test": 6407
+    },
+    "columns": [
+      "unique_identifier",
+      "native word",
+      "english word",
+      "source",
+      "score"
+    ],
+    "split_files": {
+      "train": [
+        "datasets/raw/sd/sid_train.json"
+      ],
+      "validation": [
+        "datasets/raw/sd/sid_valid.json"
+      ],
+      "test": [
+        "datasets/raw/sd/sid_test.json"
+      ]
+    }
+  },
+  {
+    "code": "mni",
+    "name": "Manipuri",
+    "native_name": "মৈতৈলোন্",
+    "script": "Bengali",
+    "aksharantar_key": "mni",
+    "source": "https://huggingface.co/datasets/ai4bharat/Aksharantar",
+    "license": "CC-BY-4.0 / CC (Aksharantar)",
+    "status": "Dataset ready",
+    "available": true,
+    "raw_counts": {
+      "train": 10060,
+      "validation": 3260,
+      "test": 4889
+    },
+    "columns": [
+      "unique_identifier",
+      "native word",
+      "english word",
+      "source",
+      "score"
+    ],
+    "split_files": {
+      "train": [
+        "datasets/raw/mni/mni_train.json"
+      ],
+      "validation": [
+        "datasets/raw/mni/mni_valid.json"
+      ],
+      "test": [
+        "datasets/raw/mni/mni_test.json"
+      ]
+    }
+  },
+  {
+    "code": "brx",
+    "name": "Bodo",
+    "native_name": "बड़ो",
+    "script": "Devanagari",
+    "aksharantar_key": "brx",
+    "source": "https://huggingface.co/datasets/ai4bharat/Aksharantar",
+    "license": "CC-BY-4.0 / CC (Aksharantar)",
+    "status": "Dataset ready",
+    "available": true,
+    "raw_counts": {
+      "train": 35618,
+      "validation": 3068,
+      "test": 4081
+    },
+    "columns": [
+      "unique_identifier",
+      "native word",
+      "english word",
+      "source",
+      "score"
+    ],
+    "split_files": {
+      "train": [
+        "datasets/raw/brx/brx_train.json"
+      ],
+      "validation": [
+        "datasets/raw/brx/brx_valid.json"
+      ],
+      "test": [
+        "datasets/raw/brx/brx_test.json"
+      ]
+    }
+  },
+  {
+    "code": "kas",
+    "name": "Kashmiri",
+    "native_name": "कॉशुर",
+    "script": "Perso-Arabic",
+    "aksharantar_key": "kas",
+    "source": "https://huggingface.co/datasets/ai4bharat/Aksharantar",
+    "license": "CC-BY-4.0 / CC (Aksharantar)",
+    "status": "Dataset ready",
+    "available": true,
+    "raw_counts": {
+      "train": 46635,
+      "validation": 4456,
+      "test": 6908
+    },
+    "columns": [
+      "unique_identifier",
+      "native word",
+      "english word",
+      "source",
+      "score"
+    ],
+    "split_files": {
+      "train": [
+        "datasets/raw/kas/kas_train.json"
+      ],
+      "validation": [
+        "datasets/raw/kas/kas_valid.json"
+      ],
+      "test": [
+        "datasets/raw/kas/kas_test.json"
+      ]
+    }
+  },
+  {
+    "code": "doi",
+    "name": "Dogri",
+    "native_name": "डोगरी",
+    "script": "Devanagari",
+    "aksharantar_key": "doi",
+    "source": "https://huggingface.co/datasets/ai4bharat/Aksharantar",
+    "license": "CC-BY-4.0 / CC (Aksharantar)",
+    "status": "Dataset ready",
+    "available": true,
+    "raw_counts": {
+      "train": 1584,
+      "validation": 0,
+      "test": 2000
+    },
+    "columns": [
+      "unique_identifier",
+      "native word",
+      "english word",
+      "source",
+      "score"
+    ],
+    "split_files": {
+      "train": [
+        "datasets/raw/doi/doi/doi_train.json"
+      ],
+      "validation": [],
+      "test": [
+        "datasets/raw/doi/doi/doi_test.json"
+      ]
+    }
+  }
+]
